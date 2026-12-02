@@ -1,5 +1,6 @@
 {
   "version": "1.0.1.0",
   "url": "https://example.com/Pinlon-Endo-Photo-Viewer-Setup-1.0.1.exe",
+  "force": "false",
   "notes": "Bug fixes and UI improvements"
 }

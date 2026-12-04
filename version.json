@@ -4,17 +4,5 @@
     "url": "https://github.com/KaungMinSat/kms-photo-viewer-for-endo/releases/download/v1.0.0.0/KMS.Photo.Viewer.for.Endo.exe",
     "force": "false",
     "notes": "Initial release"
-  },
-  {
-    "version": "1.0.0.1",
-    "url": "https://github.com/KaungMinSat/kms-photo-viewer-for-endo/releases/download/v1.0.1.0/KMS.Photo.Viewer.for.Endo.exe",
-    "force": "false",
-    "notes": "Bug fixes and UI improvements"
-  },
-  {
-    "version": "1.0.0.3",
-    "url": "https://github.com/KaungMinSat/kms-photo-viewer-for-endo/releases/download/v1.1.0.0/KMS.Photo.Viewer.for.Endo.exe",
-    "force": "false",
-    "notes": "Mandatory update with print layout fixes"
   }
 ]

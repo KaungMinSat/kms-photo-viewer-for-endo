@@ -9,6 +9,6 @@
     "version": "1.0.0.1",
     "url": "https://github.com/KaungMinSat/kms-photo-viewer-for-endo/raw/refs/heads/main/releases/Endoscopy%20Photo%20Viewer%20(1.0.0.1).exe",
     "force": "false",
-    "notes": "\nFixed loading message dosn't show correctly.\nFixed opening app lag for a few seconds."
+    "notes": "Fixed loading message dosn't show correctly. Fixed opening app lag for a few seconds."
   }
 ]

@@ -16,5 +16,11 @@
     "url": "https://github.com/KaungMinSat/kms-photo-viewer-for-endo/raw/refs/heads/main/releases/Endoscopy%20Photo%20Viewer%20(1.0.0.2).exe",
     "force": "false",
     "notes": "- Fixed photo print preview margins.\n- Added Copy, Cut, Rename, and Delete for selected photos."
+  },
+  {
+    "version": "1.0.0.3",
+    "url": "https://github.com/KaungMinSat/kms-photo-viewer-for-endo/raw/refs/heads/main/releases/Endoscopy%20Photo%20Viewer%20(1.0.0.3).exe",
+    "force": "false",
+    "notes": "- Fixed loading photo are taking too long.\n- Fixed some bugs."
   }
 ]
